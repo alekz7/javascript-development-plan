@@ -1,0 +1,17 @@
+{
+  "name": "js-memory-profiling-lab",
+  "version": "1.0.0",
+  "description": "",
+  "main": "leaky-app.js",
+  "scripts": {
+    "start": "esbuild leaky-app.js --bundle --outfile=dist/bundle.js --servedir=. --loader:.js=jsx",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "esbuild": "^0.27.3"
+  }
+}

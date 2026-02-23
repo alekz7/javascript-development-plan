@@ -1,0 +1,19 @@
+{
+  "name": "react-internals-lab",
+  "version": "1.0.0",
+  "description": "This repository contains practical examples demonstrating core concepts of React's internal architecture, as outlined in Phase 2 of the Expert-Level Development Plan.",
+  "main": "index.js",
+  "scripts": {
+    "start": "esbuild src/index.js --bundle --outfile=dist/bundle.js --servedir=. --loader:.js=jsx --loader:.jsx=jsx",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "esbuild": "^0.27.3",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  }
+}

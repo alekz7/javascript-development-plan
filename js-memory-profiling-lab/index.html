@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Memory Profiling Lab</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        .container { margin-bottom: 20px; padding: 20px; border: 1px solid #ccc; border-radius: 8px; }
+        button { margin-right: 10px; }
+    </style>
+</head>
+<body>
+    <h1>JavaScript Memory Profiling Lab</h1>
+    <p>Open the Chrome DevTools (Memory tab) to get started.</p>
+
+    <div class="container">
+        <h2>1. Detached DOM Leak</h2>
+        <p>This button creates a large number of DOM nodes. A reference to these nodes is kept in an array. When the "clear" button is clicked, the nodes are removed from the DOM, but the reference in the array remains, creating a "detached DOM" memory leak.</p>
+        <button id="create-detached-nodes">Create Leaky DOM Nodes</button>
+        <button id="clear-leaky-container">Clear Leaky Container</button>
+        <div id="leaky-container"></div>
+    </div>
+
+    <div class="container">
+        <h2>2. Long-Living Closure Leak</h2>
+        <p>This button creates a closure that captures a reference to a large object (`theLeakyObject`). Even when we no longer need the object, the closure keeps it alive in memory because the closure itself is still referenced (e.g., as an event listener or a timeout).</p>
+        <button id="create-closure-leak">Create Closure Leak</button>
+    </div>
+
+    <script src="dist/bundle.js"></script>
+</body>
+</html>
